@@ -1,4 +1,10 @@
 public class Evklid {
+    /**
+     * Рекурсивно находит коэффициенты x, y для уравнения ax + by = НОД(a, b).
+     * @param a первое число
+     * @param b второе число
+     * @return массив из трёх чисел: [НОД, x, y]
+     */
     public static long[] extendedGcdRec(long a, long b) {
         if (b == 0) {
             return new long[]{Math.abs(a), 1, 0};
